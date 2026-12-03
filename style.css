@@ -873,3 +873,43 @@
     width: 100%;
     display: block;
 }
+.footer_wrap {
+    width: 100%;
+    background-color: #6B6386;
+    padding-top: 25px;
+    padding-bottom: 25px;
+}
+.footer {
+    max-width: 1280px;
+    margin: auto;
+    padding-left: 20px;
+    padding-right: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.foot_left {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+.foot_left p {
+    font-size: 13px;
+    color: #CBC6DC;
+}
+.foot_right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.foot_ico {
+    border: 2px solid #867FA0;
+    padding: 12px;
+    border-radius: 12px;
+    color: white;
+    cursor: pointer;
+}
+.foot_ico:hover {
+    background-color: #5B45FF;
+    border-color: #5B45FF;
+}
