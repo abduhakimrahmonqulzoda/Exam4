@@ -698,3 +698,72 @@
 .btn_sec7:hover {
     background-color: #4632db;
 }
+
+.section8_wrap {
+    width: 100%;
+    background-color: #F4F3FB;
+    padding-top: 120px;
+    padding-bottom: 60px;
+}
+.section8 {
+    max-width: 1280px;
+    margin: auto;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+.sec8_title {
+    font-size: 38px;
+    line-height: 48px;
+    color: #2D2D2D;
+    text-align: center;
+    max-width: 780px;
+    margin: auto;
+    margin-bottom: 45px;
+}
+.sec8_cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    max-width: 980px;
+    margin: auto;
+}
+.sec8_card {
+    background-color: white;
+    padding: 36px 40px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+.sec8_top {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.sec8_top h3 {
+    font-size: 20px;
+    line-height: 26px;
+    color: #2D2D2D;
+    max-width: 240px;
+}
+.sec8_card p {
+    font-size: 14px;
+    line-height: 22px;
+    color: #8E8C9E;
+}
+.ico_sec8_red {
+    font-size: 40px;
+    color: #F25C54;
+}
+.ico_sec8_purple {
+    font-size: 40px;
+    color: #5B45FF;
+}
+.ico_sec8_green {
+    font-size: 40px;
+    color: #2DBC7C;
+}
+.ico_sec8_yellow {
+    font-size: 40px;
+    color: #FFC83D;
+}
